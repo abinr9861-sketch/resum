@@ -1,0 +1,131 @@
+@media(max-width:768px){
+.Navabar{
+    flex-direction: column;
+    padding: 15px 20px;
+}
+.Navabar ul{
+    flex-direction: column;
+    margin: 10px 0;
+}
+.Navabar ul li{
+    margin: 10px 0;
+}
+.btn{
+    margin-top: 10px;
+}
+}
+@media(max-width:900px){
+    .hero{
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 40px 25px;
+    }
+    .hero-text{
+        width: 100%;
+    }
+    .hero-img img{
+        width: 220px;
+        height: 220px;
+        margin-bottom: 20px;
+    }
+}
+/* ===== Contact Section ===== */
+.contact {
+    padding: 100px 60px;
+    text-align: center;
+    background: #1a1a1a;
+    color: #fff;
+}
+
+.contact .section-title {
+    font-size: 36px;
+    color: orange;
+    margin-bottom: 15px;
+}
+
+.contact .section-subtitle {
+    color: #ccc;
+    margin-bottom: 50px;
+    font-size: 18px;
+}
+
+/* Buttons Container */
+.contact-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+/* Buttons Style */
+.contact-buttons .btn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 16px;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+/* WhatsApp Button */
+.contact-buttons .btn.whatsapp {
+    background: #25D366; /* WhatsApp green */
+    color: white;
+}
+
+.contact-buttons .btn.whatsapp:hover {
+    background: #1ebe5d;
+    transform: scale(1.05);
+}
+
+/* Email Button */
+.contact-buttons .btn.email {
+    background: #f39c12; /* Orange */
+    color: black;
+}
+
+.contact-buttons .btn.email:hover {
+    background: #e88b0c;
+    transform: scale(1.05);
+}
+
+/* Optional: Icon inside button */
+.contact-buttons .icon {
+    width: 20px;
+    height: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .contact-buttons {
+        flex-direction: column;
+    }
+    .contact-buttons .btn {
+        justify-content: center;
+    }
+}
+.fade-in {
+    opacity: 0;
+    transform: translateY(40px);
+    animation: fadeInUp 1s ease forwards;
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.projects-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+    margin-top: 60px;
+
+    /* Pro Effects */
+    perspective: 1200px;
+    animation: fadeUp 1s ease forwards;
+}
